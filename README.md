@@ -47,16 +47,21 @@ Target variable `Churn`: 0 = No, 1 = Yes.
 3)  `final_train.csv` – Balanced training dataset.
 4)  `final_validation.csv` – Validation dataset.
 5) `final_test.csv` – Held-out testing dataset.
+6) `Datafile_for_FA26_ML_6171_16347_4_ITAI1371_FINAL.pdf` – Data file.
+7) `Telecom Customer Churn_ Model Comparison Final Table.pdf` – Model comparison table.
+8) `Report_FA26_ML_6171_16347_4_ITAI1371.pdf` – Analysis report.
+9) `Final_Deck_FA26_ML_6171_16347_4_ITAI1371.pdf` – Presentation (maximum four slides).
+10) Reflection journals – Individual reflection journals in PDF format.
 
 ## Team Responsibilities
 
  Team Member            Assignment 
 
-Diane            Data preprocessing, GitHub coordination, project integration, and final submission 
-Kei'Chara        Logistic Regression and Decision Tree 
+Diane            Data preprocessing, GitHub coordination, project integration, presentation deck, and final submission 
+Kei'Chara        Model comparison table 
 Elquin           K-Nearest Neighbors (KNN) and Support Vector Classifier (SVC) 
-Aaliyah          Random Forest and Gradient Boosting; model comparison tables, graphs, and analysis 
-Seth             Voting ensemble and Bayesian ensemble; technical review with Aaliyah 
+Aaliyah          Data file 
+Seth             Logistic Regression, Decision Tree, Random Forest, and Gradient Boosting; ROC curves, Voting and Bayesian ensembles, validation vs testing, and analysis report 
 
 ## Model Evaluation
 Each classification model should report:
